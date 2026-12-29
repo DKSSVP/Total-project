@@ -1,5 +1,15 @@
 # GenAI Technical Projects – 2026
 
+## 📘 Overall Project Documentation
+
+**Complete GenAI Technical Documentation – 2026**
+
+This document contains the consolidated documentation for all 39 GenAI technical tasks, covering project objectives, implementation details, technologies, execution evidence, and technical explanations.
+
+📄 **[View / Download Overall Project Documentation](documentation/TASK%20DOCUMENTATION.docx)**
+
+---
+
 ## Overview
 
 This repository contains 39 technical projects developed as part of the GenAI Technical learning and implementation journey.
@@ -9,6 +19,7 @@ The projects cover Python development, Generative AI, API integrations, automati
 ## Project Categories
 
 ### 1. AI & Generative AI
+
 - AI Help Desk Agent
 - AssetPilot AI
 - Autonomous AI Job Matching Agent
@@ -16,6 +27,7 @@ The projects cover Python development, Generative AI, API integrations, automati
 - Prompt Engineering
 
 ### 2. Speech & Audio Processing
+
 - Audio Preprocessing
 - Azure Pronunciation Assessment
 - Azure Speech SDK
@@ -24,11 +36,13 @@ The projects cover Python development, Generative AI, API integrations, automati
 - Whisper Transcription
 
 ### 3. Computer Vision
+
 - Computer Vision Gaze Math
 - Facial Landmark Iris Tracking
 - OpenCV Vision Processing
 
 ### 4. API Integration & Web Scraping
+
 - ActivityWatch API Discovery
 - Apify Web Scraping Interfacing
 - SheetDB API Integration
@@ -36,6 +50,7 @@ The projects cover Python development, Generative AI, API integrations, automati
 - Tool Execution Routing
 
 ### 5. Data Processing & Validation
+
 - Batch Processing Validation
 - JSON Repair Engine
 - JSON Schema Alignment
@@ -44,6 +59,7 @@ The projects cover Python development, Generative AI, API integrations, automati
 - Mock API Interfacing
 
 ### 6. System Optimization & Monitoring
+
 - Centralized Proctor Alert Engine
 - Developer Focus Timeline Extraction
 - Fail Safe Safeguards
@@ -59,6 +75,7 @@ The projects cover Python development, Generative AI, API integrations, automati
 - Security Hardening and Credential Audit
 
 ### 7. Other Projects
+
 - Portfolio
 
 ## Technologies Used
@@ -81,6 +98,8 @@ The projects cover Python development, Generative AI, API integrations, automati
 ## Repository Structure
 
 Each project is maintained in its own folder with its respective source code, configuration files, documentation, and implementation resources.
+
+The consolidated project documentation is maintained separately in the `documentation` folder.
 
 ## Purpose
 
