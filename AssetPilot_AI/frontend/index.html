@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AssetPilot | IT Asset Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">A</div>
+            <div>
+                <h2>AssetPilot</h2>
+                <small>IT Asset Management</small>
+            </div>
+        </div>
+
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav>
+            <a href="#dashboard" class="nav-item active">▦ Dashboard</a>
+            <a href="#assets" class="nav-item">▣ All Assets</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="system-status">
+                <span class="status-dot"></span>
+                <span>Inventory Connected</span>
+            </div>
+            <p>Day 33 · Asset Management</p>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h1>Asset Dashboard</h1>
+                <p>Monitor and manage your IT inventory.</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">AP</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Asset Manager</small>
+                </div>
+            </div>
+
+        </header>
+
+        <!-- Asset Statistics -->
+
+        <section id="dashboard" class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">▣</div>
+                <p>Total Assets</p>
+                <h2 id="totalAssets">0</h2>
+                <small>All registered assets</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Available</p>
+                <h2 id="availableAssets">0</h2>
+                <small>Ready for assignment</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">♙</div>
+                <p>In Use</p>
+                <h2 id="assignedAssets">0</h2>
+                <small>Currently assigned</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⚙</div>
+                <p>Pending Repair</p>
+                <h2 id="maintenanceAssets">0</h2>
+                <small>Needs attention</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">⇄</div>
+                <p>In Transit</p>
+                <h2 id="transitAssets">0</h2>
+                <small>Being transferred</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon gray">▤</div>
+                <p>Retired</p>
+                <h2 id="retiredAssets">0</h2>
+                <small>Retired equipment</small>
+            </div>
+
+        </section>
+
+        <!-- Asset Inventory -->
+
+        <section class="panel assets-panel" id="assets">
+
+            <div class="panel-heading">
+
+                <div>
+                    <h2>Asset Inventory</h2>
+                    <p>Search and view all registered IT equipment.</p>
+                </div>
+
+                <span class="online-badge" id="inventoryCount">
+                    Loading assets...
+                </span>
+
+            </div>
+
+            <!-- Search -->
+
+            <div class="search-box">
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by asset name, ID or asset tag..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <!-- Status Filters -->
+
+            <div class="filter-section">
+
+                <button class="filter-btn active" data-status="all">
+                    All Assets
+                </button>
+
+                <button class="filter-btn" data-status="available">
+                    Available
+                </button>
+
+                <button class="filter-btn" data-status="in use">
+                    In Use
+                </button>
+
+                <button class="filter-btn" data-status="repair">
+                    Pending Repair
+                </button>
+
+                <button class="filter-btn" data-status="in transit">
+                    In Transit
+                </button>
+
+                <button class="filter-btn" data-status="retired">
+                    Retired
+                </button>
+
+            </div>
+
+            <!-- Inventory Table -->
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Asset ID</th>
+                            <th>Asset Tag</th>
+                            <th>Asset Name</th>
+                            <th>Category</th>
+                            <th>Status</th>
+                            <th>Assigned To</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="assetTable">
+
+                        <tr>
+                            <td colspan="6">Loading inventory...</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="table-footer">
+
+                <p id="assetResultCount">
+                    Loading inventory...
+                </p>
+
+                <button class="secondary-btn" id="viewAllBtn">
+                    Show All Assets
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>AssetPilot · IT Asset Management Dashboard · Connected to ITAMbox</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

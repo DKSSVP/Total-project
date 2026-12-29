@@ -1,0 +1,21 @@
+DAY 21 - UNSCRIPTED SPEAKING EVALUATION
+=============================================
+
+Topic: Explain how technology helps students.
+
+TRANSCRIPTION
+------------------------------
+Technology helps students learn more easily, quickly and efficiently. With the help of smartphones, computers and internet, students can access education videos, online classes and digital books, and learning apps, anything and anywhere. Technologies help students understand the difficult topics through simple explanations, animations and practical examples. Students can use AI tools to clear their doubts, practice questions, improve the communication skills and practice prepare for exams. Online learning allows students to learn from experienced teachers around the world. Technologies also help students develop creativity, problem solving and teamwork by working on projects and presentations. It saves time and makes education more accessible to everyone. However, students should use technologies wisely avoiding distractions and verify the information they find online. In conclusion, technologies make learning easier, more interesting and more effective, help students improve their knowledge and build better future. Thank you. Thank you.
+
+BASIC SPEAKING METRICS
+------------------------------
+Duration: 120.00 seconds
+Word Count: 144
+Words Per Minute: 72.0
+Filler Word Count: 0
+
+EVALUATION LIMITATIONS
+------------------------------
+Groq Whisper was used for speech transcription.
+Words per minute and filler-word count are basic local metrics.
+Actual Azure prosody, rhythm, and accuracy scores were not calculated.

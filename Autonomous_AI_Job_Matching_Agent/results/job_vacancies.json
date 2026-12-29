@@ -1,0 +1,114 @@
+{
+    "industry": "IT / Software Development",
+    "target_country": "India",
+    "source_url": "https://himalayas.app/jobs/countries/india",
+    "generated_at": "2026-12-02T07:15:25.990980+00:00",
+    "total_pages_scraped": 5,
+    "total_jobs_extracted": 5,
+    "total_india_eligible": 5,
+    "total_listing_pages_scraped": 1,
+    "total_job_pages_scraped": 5,
+    "total_jobs_discovered": 884,
+    "jobs": [
+        {
+            "job_title": "Staff AI Engineer",
+            "company": "Orbitshift.ai",
+            "location": "India",
+            "skills": [
+                "Python",
+                "Machine Learning",
+                "AI Engineering",
+                "Backend Engineering",
+                "AI-ML Engineering",
+                "Applied AI",
+                "GenAI",
+                "Software Engineering"
+            ],
+            "experience": "10+ years",
+            "job_description": "Staff AI Engineer at OrbitShift to set AI technical strategy, design GenAI systems, own production pipelines, and lead AI roadmap with backend depth.",
+            "source_url": "https://himalayas.app/companies/orbitshift-ai/jobs/staff-ai-engineer",
+            "india_eligible": true,
+            "eligibility_reason": "Himalayas lists India as the permitted country."
+        },
+        {
+            "job_title": "Manager, AI Engineering",
+            "company": "h2o.ai",
+            "location": "India",
+            "skills": [
+                "Python",
+                "Kubernetes",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Machine Learning",
+                "GenAI",
+                "Leadership"
+            ],
+            "experience": "5 years",
+            "job_description": "Manager, AI Engineering at H2O.ai to advise customers, design GenAI/ML solutions, lead technical delivery, and mentor a team, focusing on secure sovereign AI deployments.",
+            "source_url": "https://himalayas.app/companies/h2o-ai/jobs/manager-ai-engineering",
+            "india_eligible": true,
+            "eligibility_reason": "Himalayas lists India as the permitted country."
+        },
+        {
+            "job_title": "AI Engineer – Agentic AI & Cloud Discovery",
+            "company": "Pragmatike",
+            "location": "India",
+            "skills": [
+                "Go",
+                "Python",
+                "LLM APIs",
+                "RAG",
+                "Structured Extraction",
+                "Evaluation Metrics",
+                "Docker",
+                "Kubernetes"
+            ],
+            "experience": "4+ years",
+            "job_description": "AI Engineer at Pragmatike to build production Go services and Python LLM pipelines for AI security, including agent forensics and cloud discovery, with evaluation and monitoring.",
+            "source_url": "https://himalayas.app/companies/pragmatike/jobs/ai-engineer-agentic-ai-cloud-discovery",
+            "india_eligible": true,
+            "eligibility_reason": "Himalayas lists India as the permitted country."
+        },
+        {
+            "job_title": "Google Cloud AI/ML Engineer",
+            "company": "Synthlane Technologies Private Limited",
+            "location": "India",
+            "skills": [
+                "Google Cloud",
+                "Python",
+                "ML Evaluation",
+                "Production AI Systems",
+                "Cloud Networking",
+                "Cloud Security",
+                "ML AI",
+                "Software Engineering"
+            ],
+            "experience": "3-10 years",
+            "job_description": "Google Cloud AI/ML Engineer at Synthlane to design, build, and run production AI solutions on Google Cloud for partners, ensuring quality, security, and client ownership.",
+            "source_url": "https://himalayas.app/companies/synthlane-technologies-private-limited/jobs/google-cloud-ai-ml-engineer",
+            "india_eligible": true,
+            "eligibility_reason": "Himalayas lists India as the permitted country."
+        },
+        {
+            "job_title": "AI/ML Engineer - Fully Remote | Upto $85/hr",
+            "company": "Mercor",
+            "location": "India",
+            "skills": [
+                "Machine Learning",
+                "AI",
+                "LLM",
+                "Python",
+                "Go",
+                "AI coding agents",
+                "Model evaluation",
+                "Production ML"
+            ],
+            "experience": "2+ years",
+            "job_description": "AI/ML Engineer at Mercor to use AI coding agents for ML tasks, evaluate model outputs, and deliver production ML systems on a contract basis.",
+            "source_url": "https://himalayas.app/companies/mercor/jobs/ai-ml-engineer-fully-remote-upto-85-hr-7163925204",
+            "india_eligible": true,
+            "eligibility_reason": "Himalayas lists India among the permitted countries."
+        }
+    ]
+}

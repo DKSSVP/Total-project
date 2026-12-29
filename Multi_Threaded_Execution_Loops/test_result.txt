@@ -1,0 +1,69 @@
+DAY 25 - MULTI-THREADED EXECUTION LOOPS
+TEST RESULTS
+
+==================================================
+VERSION 1: SIMULTANEOUS AUDIO AND VIDEO CAPTURE
+==================================================
+
+Status: PASSED
+
+Test Description:
+Tested simultaneous webcam frame capture and microphone audio
+capture using separate Python threads and queues.
+
+Test Results:
+- Processed video frames: 745
+- Processed audio chunks: 947
+- Remaining video queue: 0
+- Remaining audio queue: 0
+- Webcam resource released successfully.
+- Microphone resource released successfully.
+- Application stopped successfully.
+
+Observation:
+Both capture threads started after device initialization.
+The application processed the captured data without errors
+during the test.
+
+==================================================
+VERSION 2: SEPARATE AUDIO AND VIDEO RECORDING
+==================================================
+
+Status: PASSED
+
+Test Description:
+Tested simultaneous webcam video recording and microphone
+audio recording, saving the outputs as separate files.
+
+Test Results:
+- Processed video frames: 159
+- Processed audio chunks: 249
+- Video duration: 5.30 seconds
+- Audio duration: 5.78 seconds
+- Duration difference: 0.48 seconds
+- Video queue remaining: 0
+- Audio queue remaining: 0
+
+Generated Files:
+- output/day25_video.mp4
+- output/day25_audio.wav
+
+File Verification:
+- MP4 video file created successfully.
+- WAV audio file created successfully.
+- Both recording files were verified.
+
+Observation:
+Both capture threads started after device initialization.
+Audio and video recording durations were close, with a
+0.48-second difference. Exact synchronization is not
+guaranteed by the current implementation.
+
+==================================================
+FINAL RESULT
+==================================================
+
+Version 1: PASSED
+Version 2: PASSED
+
+Day 25 implementation and testing completed successfully.

@@ -1,0 +1,8 @@
+# Generated test audio files
+test_audio*.wav
+
+# Documentation files
+*.docx
+
+# Image files
+*.png

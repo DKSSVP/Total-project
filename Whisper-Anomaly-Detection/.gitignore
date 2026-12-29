@@ -1,0 +1,17 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+#Python cache files
+__pycache__/
+*.py[cod]
+
+# Documentation
+*.docx
+
+#audio files
+*.m4a
+
+#json files
+*.json

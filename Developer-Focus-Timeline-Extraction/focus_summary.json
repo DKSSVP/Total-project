@@ -1,0 +1,15 @@
+{
+  "period_start": "2026-12-22T15:23:53.518290+05:30",
+  "period_end": "2026-12-23T15:23:53.518290+05:30",
+  "period_minutes": 1440.0,
+  "window_events_received": 2551,
+  "afk_events_received": 51,
+  "confirmed_afk_minutes": 275.8,
+  "developer_applications": {
+    "Chrome": 183.13,
+    "VS Code": 14.04
+  },
+  "total_tracked_application_minutes": 197.17,
+  "unaccounted_or_excluded_minutes": 967.03,
+  "note": "Application time is estimated from foreground-window events. AFK intervals are excluded. Applications outside the allow-list and periods without covered events are not counted as developer-tool time. This does not prove that all tracked time was productive work."
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context.dev | Web Scraping Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-icon">C</div>
+            <div>
+                <h1>Context.dev</h1>
+                <p>Web Scraping Platform</p>
+            </div>
+        </div>
+        <div class="api-status">
+            <span class="status-dot"></span>
+            Backend Dashboard
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p class="eyebrow">DAY 34 PROJECT</p>
+            <h2>Web Scraping Dashboard</h2>
+            <p>Submit websites, monitor scraping jobs, and retrieve raw data.</p>
+        </section>
+
+        <section class="card scrape-card">
+            <h3>Start a Scraping Job</h3>
+            <p class="description">Enter the website URL you want to scrape.</p>
+
+            <form id="scrapeForm">
+                <label for="websiteUrl">Website URL</label>
+                <div class="url-input">
+                    <input
+                        type="url"
+                        id="websiteUrl"
+                        placeholder="https://example.com"
+                        required
+                    >
+                    <button type="submit" id="scrapeButton">
+                        Start Scraping
+                    </button>
+                </div>
+            </form>
+
+            <p id="message" class="message"></p>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span>Total Jobs</span>
+                <h2 id="totalJobs">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Running</span>
+                <h2 id="runningJobs">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Completed</span>
+                <h2 id="completedJobs">0</h2>
+            </div>
+        </section>
+
+        <section class="card job-card">
+            <div class="section-heading">
+                <div>
+                    <h3>Scraping Job Monitor</h3>
+                    <p class="description">Track the current batch status.</p>
+                </div>
+                <button id="refreshButton" class="secondary-button">
+                    Refresh Status
+                </button>
+            </div>
+
+            <div id="emptyState" class="empty-state">
+                No scraping jobs submitted yet.
+            </div>
+
+            <div id="jobDetails" class="job-details hidden">
+                <div class="job-info">
+                    <div>
+                        <span class="muted">Batch ID</span>
+                        <p id="batchId">-</p>
+                    </div>
+                    <div>
+                        <span class="muted">Status</span>
+                        <p id="batchStatus">-</p>
+                    </div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-heading">
+                        <span>Scraping Progress</span>
+                        <span id="progressText">0%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div id="progressBar" class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <div class="job-actions">
+                    <button id="resultsButton" class="secondary-button" disabled>
+                        Retrieve Results
+                    </button>
+                    <button id="downloadButton" class="secondary-button" disabled>
+                        Download JSON
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="card results-card">
+            <h3>Raw Scraping Results</h3>
+            <p class="description">Retrieved JSON data will appear here.</p>
+            <pre id="resultsOutput">No results available.</pre>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Day 34 | Context.dev Web Scraping Integration</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

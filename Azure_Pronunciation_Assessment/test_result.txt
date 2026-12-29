@@ -1,0 +1,136 @@
+
+DAY 20 - PRONUNCIATION ASSESSMENT
+==================================
+
+Date and Time:
+2026-10-23 13:04:27
+
+Reference Text:
+Artificial intelligence is transforming the way people learn,
+communicate, and work. Practicing speaking every day helps
+improve confidence, pronunciation, and communication skills.
+
+Recognized Text:
+Artificial intelligence is transforming the way people learn, communicate and work. Practice speaking everyday helps improve confidence, pronunciation and learning.
+
+Text Similarity:
+71.43%
+
+Audio File:
+C:\Users\HR_Exe\Desktop\Craftechco\GEN-AI\Day to Day tasks\Day20_Azure_Pronunciation_Assessment\day20_pronunciation_audio.wav
+
+Status:
+COMPLETED
+
+Assessment Method:
+Groq Whisper transcription and text similarity.
+
+Note:
+Text similarity compares recognized words with the reference text.
+It is not an Azure pronunciation assessment score.
+It does not measure individual pronunciation,
+articulation, prosody, or multidimensional fluency.
+
+==================================
+
+DAY 20 - PRONUNCIATION ASSESSMENT
+==================================
+
+Date and Time:
+2026-10-23 13:06:19
+
+Reference Text:
+Artificial intelligence is transforming the way people learn,
+communicate, and work. Practicing speaking every day helps
+improve confidence, pronunciation, and communication skills.
+
+Recognized Text:
+Visual intelligence is transforming the way people learn, communicate and work. Practicing speak everyday helps improve confidence, pronunciation and communication skills.
+
+Text Similarity:
+74.42%
+
+Audio File:
+C:\Users\HR_Exe\Desktop\Craftechco\GEN-AI\Day to Day tasks\Day20_Azure_Pronunciation_Assessment\day20_pronunciation_audio.wav
+
+Status:
+COMPLETED
+
+Assessment Method:
+Groq Whisper transcription and text similarity.
+
+Note:
+Text similarity compares recognized words with the reference text.
+It is not an Azure pronunciation assessment score.
+It does not measure individual pronunciation,
+articulation, prosody, or multidimensional fluency.
+
+==================================
+
+DAY 20 - PRONUNCIATION ASSESSMENT
+==================================
+
+Date and Time:
+2026-10-23 13:13:54
+
+Reference Text:
+Artificial intelligence is transforming the way people learn,
+communicate, and work. Practicing speaking every day helps
+improve confidence, pronunciation, and communication skills.
+
+Recognized Text:
+Artificial intelligence is transforming the way people learn, communicate and work. Practicing speak everyday helps improving confidence, pronunciation and communication. That's it. Thank you.
+
+Text Similarity:
+60.87%
+
+Audio File:
+c:\Users\HR_Exe\Desktop\Craftechco\GEN-AI\Day to Day tasks\Day20_Azure_Pronunciation_Assessment\day20_pronunciation_audio.wav
+
+Status:
+COMPLETED
+
+Assessment Method:
+Groq Whisper transcription and text similarity.
+
+Note:
+Text similarity compares recognized words with the reference text.
+It is not an Azure pronunciation assessment score.
+It does not measure individual pronunciation,
+articulation, prosody, or multidimensional fluency.
+
+==================================
+
+DAY 20 - PRONUNCIATION ASSESSMENT
+==================================
+
+Date and Time:
+2026-10-26 10:51:25
+
+Reference Text:
+Artificial intelligence is transforming the way people learn,
+communicate, and work. Practicing speaking every day helps
+improve confidence, pronunciation, and communication skills.
+
+Recognized Text:
+Artificial intelligence is transforming the way people learn, communicate and work. Practice speak everyday helps improve confidence, pronunciation and communication skills.
+
+Text Similarity:
+74.42%
+
+Audio File:
+c:\Users\HR_Exe\Desktop\Craftechco\GEN-AI\Day to Day tasks\Day20_Azure_Pronunciation_Assessment\day20_pronunciation_audio.wav
+
+Status:
+COMPLETED
+
+Assessment Method:
+Groq Whisper transcription and text similarity.
+
+Note:
+Text similarity compares recognized words with the reference text.
+It is not an Azure pronunciation assessment score.
+It does not measure individual pronunciation,
+articulation, prosody, or multidimensional fluency.
+
+==================================

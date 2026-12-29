@@ -1,0 +1,55 @@
+DAY 26 - CENTRALIZED PROCTOR ALERT ENGINE
+Test Date: 04 November 2026
+Environment: Python 3.13.9 / Windows / project .venv
+
+MODULE TESTS
+1. alert_engine.py standalone test: PASSED
+   - Normalized event generated and appended to logs/proctor_alerts.jsonl.
+   - Test payload produced CRITICAL severity.
+
+2. gaze_analyzer.py: PASSED
+   - MediaPipe Face Landmarker loaded.
+   - CENTERED, OFF_CENTER_PENDING, and GAZE_DEVIATION states observed.
+   - Sustained gaze deviation threshold: 2.0 seconds.
+
+3. audio_analyzer.py: PASSED
+   - Groq whisper-large-v3-turbo transcription successful.
+   - Ten-second WAV recording saved.
+   - Transcript, word count, WPM, segment timestamps, avg_logprob, and no_speech_prob parsed.
+   - Dictionary-based Groq segment parsing verified.
+
+INTEGRATED MAIN.PY TEST
+- Webcam worker: PASSED.
+- Gaze analysis: PASSED.
+- Microphone worker: PASSED.
+- Groq audio analysis: PASSED.
+- Audio windows processed: 4.
+- Gaze alerts detected: 1.
+- Acoustic low-confidence windows: 1.
+- Central events published in integrated run: 5.
+- Integrated event severity counts: WARNING=2, NORMAL=3.
+- Q-key shutdown: PASSED.
+- Worker shutdown and resource cleanup: PASSED.
+
+AUDIO WINDOW RESULTS
+1. 6 words; 36 WPM; avg_logprob=-1.3462; acoustic alert triggered.
+2. 5 words; 30 WPM; avg_logprob=-0.5388; no acoustic alert.
+3. 1 word; 6 WPM; avg_logprob=-0.3233; no acoustic alert.
+4. 28 words; 168 WPM; avg_logprob=-0.3171; no acoustic alert.
+
+JSONL VALIDATION
+- Total valid records: 6.
+- CRITICAL: 1 (standalone alert-engine test record).
+- WARNING: 2 (integrated runtime).
+- NORMAL: 3 (integrated runtime).
+- Required fields validated on all 6 records: PASSED.
+- All records parsed as valid JSON: PASSED.
+
+IMPLEMENTATION NOTES / LIMITATIONS
+- Groq whisper-large-v3-turbo used instead of Azure, as agreed for this project.
+- Speech quality currently reports word count, duration, and WPM; it does not provide phoneme-level pronunciation assessment.
+- avg_logprob < -1.0 is treated as a low-confidence audio signal, not definitive proof of background whispering.
+- Firebase integration and frontend telemetry are Day 27 and Day 28 scope, not implemented in Day 26.
+- Six JSONL records include one earlier standalone engine self-test plus five integrated runtime events.
+
+OVERALL DAY 26 STATUS: INTEGRATED LOCAL TEST PASSED.

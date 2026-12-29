@@ -1,0 +1,40 @@
+
+# Python virtual environments (legacy)
+.venv/
+venv/
+
+# Python cache (legacy)
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+*serviceAccount*.json
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Test cache
+.pytest_cache/
+
+# Company-restricted documentation
+*.docx
+
+# Local screenshots and images
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

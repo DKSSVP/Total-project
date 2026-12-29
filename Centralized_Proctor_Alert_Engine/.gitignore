@@ -1,0 +1,33 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Generated recordings
+output/
+logs/
+*.wav
+*.mp4
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# documentation
+*docx
+
+# images
+*.png
+*.jpg
+*.jpeg
